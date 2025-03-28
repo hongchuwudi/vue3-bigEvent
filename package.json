@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "link-staged": "link-staged",
+    "lint-staged": "lint-staged",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
